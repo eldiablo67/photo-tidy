@@ -1,0 +1,436 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1B2C3D40000000000000101 /* PhotoTidyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000001 /* PhotoTidyApp.swift */; };
+		A1B2C3D40000000000000102 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000002 /* ContentView.swift */; };
+		A1B2C3D40000000000000103 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000003 /* Components.swift */; };
+		A1B2C3D40000000000000104 /* ScanStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000004 /* ScanStore.swift */; };
+		A1B2C3D40000000000000105 /* PhotoLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000005 /* PhotoLibrary.swift */; };
+		A1B2C3D40000000000000106 /* TidyCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000006 /* TidyCore.swift */; };
+		A1B2C3D40000000000000107 /* ScanModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000007 /* ScanModels.swift */; };
+		A1B2C3D40000000000000108 /* TidyCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000008 /* TidyCoreTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A1B2C3D40000000000000081 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1B2C3D40000000000000050 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1B2C3D40000000000000030;
+			remoteInfo = PhotoTidy;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A1B2C3D40000000000000001 /* PhotoTidyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoTidyApp.swift; sourceTree = "<group>"; };
+		A1B2C3D40000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1B2C3D40000000000000003 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		A1B2C3D40000000000000004 /* ScanStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanStore.swift; sourceTree = "<group>"; };
+		A1B2C3D40000000000000005 /* PhotoLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoLibrary.swift; sourceTree = "<group>"; };
+		A1B2C3D40000000000000006 /* TidyCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TidyCore.swift; sourceTree = "<group>"; };
+		A1B2C3D40000000000000007 /* ScanModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanModels.swift; sourceTree = "<group>"; };
+		A1B2C3D40000000000000008 /* TidyCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TidyCoreTests.swift; sourceTree = "<group>"; };
+		A1B2C3D40000000000000010 /* PhotoTidy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhotoTidy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D40000000000000011 /* PhotoTidyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PhotoTidyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D40000000000000041 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D40000000000000044 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1B2C3D40000000000000020 = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000021 /* PhotoTidy */,
+				A1B2C3D40000000000000027 /* PhotoTidyTests */,
+				A1B2C3D40000000000000028 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000021 /* PhotoTidy */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000001 /* PhotoTidyApp.swift */,
+				A1B2C3D40000000000000022 /* Models */,
+				A1B2C3D40000000000000023 /* Logic */,
+				A1B2C3D40000000000000024 /* Services */,
+				A1B2C3D40000000000000025 /* Store */,
+				A1B2C3D40000000000000026 /* Views */,
+			);
+			path = PhotoTidy;
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000022 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000007 /* ScanModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000023 /* Logic */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000006 /* TidyCore.swift */,
+			);
+			path = Logic;
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000024 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000005 /* PhotoLibrary.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000025 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000004 /* ScanStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000026 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000002 /* ContentView.swift */,
+				A1B2C3D40000000000000003 /* Components.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000027 /* PhotoTidyTests */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000008 /* TidyCoreTests.swift */,
+			);
+			path = PhotoTidyTests;
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000028 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000010 /* PhotoTidy.app */,
+				A1B2C3D40000000000000011 /* PhotoTidyTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1B2C3D40000000000000030 /* PhotoTidy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D40000000000000061 /* Build configuration list for PBXNativeTarget "PhotoTidy" */;
+			buildPhases = (
+				A1B2C3D40000000000000040 /* Sources */,
+				A1B2C3D40000000000000041 /* Frameworks */,
+				A1B2C3D40000000000000042 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PhotoTidy;
+			productName = PhotoTidy;
+			productReference = A1B2C3D40000000000000010 /* PhotoTidy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A1B2C3D40000000000000031 /* PhotoTidyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D40000000000000062 /* Build configuration list for PBXNativeTarget "PhotoTidyTests" */;
+			buildPhases = (
+				A1B2C3D40000000000000043 /* Sources */,
+				A1B2C3D40000000000000044 /* Frameworks */,
+				A1B2C3D40000000000000045 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1B2C3D40000000000000080 /* PBXTargetDependency */,
+			);
+			name = PhotoTidyTests;
+			productName = PhotoTidyTests;
+			productReference = A1B2C3D40000000000000011 /* PhotoTidyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1B2C3D40000000000000050 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A1B2C3D40000000000000030 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A1B2C3D40000000000000031 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = A1B2C3D40000000000000030;
+					};
+				};
+			};
+			buildConfigurationList = A1B2C3D40000000000000060 /* Build configuration list for PBXProject "PhotoTidy" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A1B2C3D40000000000000020;
+			productRefGroup = A1B2C3D40000000000000028 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B2C3D40000000000000030 /* PhotoTidy */,
+				A1B2C3D40000000000000031 /* PhotoTidyTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D40000000000000042 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D40000000000000045 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D40000000000000040 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D40000000000000101 /* PhotoTidyApp.swift in Sources */,
+				A1B2C3D40000000000000107 /* ScanModels.swift in Sources */,
+				A1B2C3D40000000000000106 /* TidyCore.swift in Sources */,
+				A1B2C3D40000000000000105 /* PhotoLibrary.swift in Sources */,
+				A1B2C3D40000000000000104 /* ScanStore.swift in Sources */,
+				A1B2C3D40000000000000102 /* ContentView.swift in Sources */,
+				A1B2C3D40000000000000103 /* Components.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D40000000000000043 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D40000000000000108 /* TidyCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1B2C3D40000000000000080 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1B2C3D40000000000000030 /* PhotoTidy */;
+			targetProxy = A1B2C3D40000000000000081 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A1B2C3D40000000000000070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1B2C3D40000000000000071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1B2C3D40000000000000072 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PhotoTidy;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "PhotoTidy reads your photo library on this iPhone to find duplicates, look-alikes, blurry and dark photos. Nothing is uploaded.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.prethyud.phototidy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A1B2C3D40000000000000073 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PhotoTidy;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "PhotoTidy reads your photo library on this iPhone to find duplicates, look-alikes, blurry and dark photos. Nothing is uploaded.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.prethyud.phototidy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A1B2C3D40000000000000074 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.prethyud.phototidy.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoTidy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PhotoTidy";
+			};
+			name = Debug;
+		};
+		A1B2C3D40000000000000075 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.prethyud.phototidy.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PhotoTidy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PhotoTidy";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1B2C3D40000000000000060 /* Build configuration list for PBXProject "PhotoTidy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D40000000000000070 /* Debug */,
+				A1B2C3D40000000000000071 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D40000000000000061 /* Build configuration list for PBXNativeTarget "PhotoTidy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D40000000000000072 /* Debug */,
+				A1B2C3D40000000000000073 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D40000000000000062 /* Build configuration list for PBXNativeTarget "PhotoTidyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D40000000000000074 /* Debug */,
+				A1B2C3D40000000000000075 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1B2C3D40000000000000050 /* Project object */;
+}
